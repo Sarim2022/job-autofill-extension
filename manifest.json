@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Autofill Pro",
+  "version": "1.0.0",
+  "description": "High-performance intelligent autofill for job applications and forms.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Smart Autofill Pro"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "all_frames": true
+    }
+  ]
+}
